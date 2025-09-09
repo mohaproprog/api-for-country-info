@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>countries info</title>
+</head>
+<body class="min-h-screen w-full bg-gradient-to-tr from-red-600 to-blue-400 flex justify-center p-8 ">
+
+   <div class="bg-white w-2/4 min-h-96 rounded-xl p-4">
+
+    <div class="input-box border-2 border-black flex items-center pl-3 w-3/5 rounded-md m-auto ">
+        <input type="text" id="inputBox" placeholder="Search country name" class="bg-none border-none outline-none flex-1">
+        <button class="bg-[#4E8ECF] p-3 rounded-md flex items-center gap-2 hover:bg-[#597b9d]">
+            <i class="fa-solid fa-magnifying-glass text-white"></i>
+            <p>Search</p>
+
+        </button>
+        
+    </div>
+    <!-- inpuu-box end -->
+
+    <!-- hero -->
+     <div class="hero flex justify-start gap-20 items-center mt-10">
+        <div class="flag">
+            <img src="https://flagcdn.com/so.svg" width="300" alt="France flag">
+
+        </div>
+        <div class="flagInfo ">
+            <div class="name flex items-center gap-7 mb-3">
+                <p class="font-sans font-bold text-5xl">SOMALIA</p>
+                <span class="bg-[#4E8ECF] rounded-md text-white p-2 text-xl">252</span>
+
+            </div>
+            <div class="capital flex items-center gap-7">
+                <p class="text-2xl font-semibold">Capital</p>
+                <span class="text-xl text-[#4E8ECF] font-semibold">Mogadishu</span>
+
+            </div>
+            <div class="continent flex items-center gap-7">
+                <p class="text-2xl font-semibold" >continent</p>
+                <span class="text-xl text-[#4E8ECF] font-semibold">Africa</span>
+
+            </div>
+            <div class="Subregion flex items-center gap-7">
+                <p class="text-2xl font-semibold">Sub-region</p>
+                <span class="text-xl text-[#4E8ECF] font-semibold">East Africa</span>
+
+            </div>
+        </div>
+     </div>
+
+     <!-- hero ended -->
+
+      <!-- temperature -->
+      <div class="mt-10 flex flex-col justify-center items-center">
+        <div class="temp flex justify-center gap-1"><p class="text-8xl font-semibold">19</p> <span class="text-8xl">°C</span></div>
+        <div class="description text-[var(--my-color)] text-5xl">Modarate</div>
+      </div>
+<!-- 
+      raw boxes for currency,language,population -->
+      <div class="rawBoxes flex gap-4 mt-14 justify-center">
+        <div class="box1 bg-[linear-gradient(to_bottom,#000000_30%,#4E8ECF_30%)] rounded-lg min-w-48  h-52 flex flex-col justify-between items-center">
+            <div><h6 class=" text-white mt-2 text-3xl font-semibold">Population</h6></div>
+            <div class="mb-8 flex flex-col items-center  p-4  ">
+                <p class="text-white text-2xl font-bold">2000000</p>
+            <span class="text-white text-2xl font-bold">People</span>
+            </div>
+
+        </div>
+        <div class="box1 bg-[linear-gradient(to_bottom,#4E8ECF_30%,#000000_30%)] rounded-lg min-w-48  h-52 flex flex-col justify-between items-center">
+            <div><h6 class=" text-white mt-2 text-3xl font-semibold">currency</h6></div>
+            <div class="mb-8 flex flex-col items-center  p-4  ">
+                <p class="text-white text-2xl font-bold">S</p>
+            <span class="text-white text-2xl font-bold">Shillings</span>
+            </div>
+
+        </div>
+        <div class="box1 bg-[linear-gradient(to_bottom,#000000_30%,#4E8ECF_30%)] rounded-lg min-w-48  h-52 flex flex-col justify-between items-center">
+            <div><h6 class=" text-white mt-2 text-3xl font-semibold">Language</h6></div>
+            <div class="mb-8 flex flex-col items-center  p-4  ">
+                <p class="text-white text-2xl font-bold">Somali</p>
+            <span class="text-white text-2xl font-bold">Language</span>
+            </div>
+
+        </div>
+
+      </div>
+
+      <!-- raw boxes ended -->
+
+      <div class="text-lg mt-7 underline text-[var(--my-color)]">
+        <a href="">Click here For More information About Somalia</a>
+      </div>
+
+
+      <!-- footer -->
+
+      <div class="flex flex-col items-center justify-center mt-6">
+        <p class=""><i class="fa-solid fa-copyright"></i>Copyright @mohaprog 2025 </p>
+      </div>
+
+
+
+   </div>
+
+
+
+
+
+
+    
+    <script src="./countries.js"></script>
+</body>
+</html>
